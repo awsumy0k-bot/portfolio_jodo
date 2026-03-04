@@ -1,350 +1,627 @@
 @charset "utf-8";
 
 body {
-	background: linear-gradient(-225deg,#e0f1fc ,#8dd6ff,#fcfbd6,#ffe79c,#f49e78)
+  background: linear-gradient(
+    -225deg,
+    #e0f1fc,
+    #8dd6ff,
+    #fcfbd6,
+    #ffe79c,
+    #f49e78
+  );
+   font-family:
+    "游ゴシック体", YuGothic, "游ゴシック Medium", "Yu Gothic Medium",
+    "游ゴシック", "Yu Gothic", sans-serif;
+  font-weight: 500;
 }
 
-/* ▼header▼ */
+
+/* ▼--header--▼ */
 .header_nav ul {
-    display: flex;
-	justify-content: end;
-    gap: 70px;
-	padding-top: 20px;
-	
+  display: flex;
+  justify-content: end;
+  gap: 70px;
+  padding-top: 20px;
 }
 .header_nav a {
-    font-size: 25px;
-    font-family: "游ゴシック体", YuGothic, "游ゴシック Medium", "Yu Gothic Medium",
+  font-size: 25px;
+  font-family:
+    "new-astro-soft", "游ゴシック体", YuGothic, "游ゴシック Medium", "Yu Gothic Medium",
     "游ゴシック", "Yu Gothic", sans-serif;
-    font-weight: bold;
+  font-weight: 300;
 }
 
 .main_visual {
-	position: relative;
+  position: relative;
 }
+/* .fv_back img {
+  width: 114%;
+  margin-left: -7%;
+} */
 .logo {
-	position:absolute;
-	left: 50px;
-	top: 100px;
+  position: absolute;
+  left: 50px;
+  top: 100px;
 }
-h1 {
-	font-size: 35px;
-	line-height: 1.77;
-	letter-spacing: 0.1em;
-	text-weight: bold;
-	text-align: center;
+.top_h1 {
+  font-size: 35px;
+  line-height: 1.77;
+  letter-spacing: 0.1em;
+  text-align: center;
 }
-h2 {
-	font-size: 16px;
-	line-height: 1.69;
-	letter-spacing: 0.1em;
-	padding-top: 33px;
-	padding-bottom: 62px;
-	text-align: center;
+.top_h2 {
+  font-size: 16px;
+  line-height: 1.93;
+  letter-spacing: 0.1em;
+  padding-top: 33px;
+  padding-bottom: 62px;
+  text-align: center;
 }
 
 /* ▼about meボタン▼ */
 .about-btn {
-	margin: 0 auto;
+  margin: 0 auto;
 }
 .about-btn a {
-	background-color: #70e4e4;
-	border: 2px solid #fff;
-   	border-radius: 60px;
-	color: #fff;
-	display: block;
-	font-weight: bold;
-	max-width: 200px;
-	padding:15px 5px;
-	text-align: center;
+  background-color: #70e4e4;
+  border: 2px solid #fff;
+  border-radius: 60px;
+  color: #fff;
+  display: block;
+  font-weight: bold;
+  max-width: 200px;
+  padding: 15px 5px;
+  text-align: center;
+  margin: 0 auto;
 }
-.about-btn.reverse:hover {
-	background-color: #fff;
-	color: #70e4e4
+.about-btn a:hover {
+  background-color: #fff;
+  color: #70e4e4;
+}
+
+/* ▼--about--▼ */
+#about h1 {
+  font-size: 47px;
+  font-family:
+    "new-astro-soft", "游ゴシック体", YuGothic, "游ゴシック Medium", "Yu Gothic Medium",
+    "游ゴシック", "Yu Gothic", sans-serif;
+  font-weight: 400;
+  padding-top: 200px;
+  text-align: center;
+  
+}
+.about_area {
+  display: flex;
+  max-width: 1000px;
+  margin: 0 auto;
+  padding-top: 149px;
+  position: relative;
+}
+.about_text {
+  width: 50%;
+  padding-left: 130px;
+  padding-right: 80px;
+}
+.name_ja {
+  font-size: 32px;
+  padding-bottom: 25px;
+}
+.name_en {
+  font-size: 28px;
+}
+.profile {
+  font-size: 16px;
+  line-height: 1.93;
+  letter-spacing: 0.1em;
+  padding-top: 75px;
+}
+.about_back {
+  position: absolute;
+  z-index:2;
+  right: 0;
+  bottom: -60px;
+  width: 50%;
+  height: auto;
+}
+/* ▼--my story--▼ */
+#about h2 {
+  font-size: 47px;
+  font-family:
+    "new-astro-soft", "游ゴシック体", YuGothic, "游ゴシック Medium", "Yu Gothic Medium",
+    "游ゴシック", "Yu Gothic", sans-serif;
+  font-weight: 400;
+  padding-top: 180px;
+  text-align: center;
+}
+.story_block {
+  position: relative;
+}
+.story_back {
+  position: absolute;
+  z-index: 2
+}
+.story_area {
+  padding-left: 0;
+  margin: 0;
+  position: absolute;
+  z-index: 3;
+  bottom: 25rem;
+  left: 31.25rem;
+}
+.story_item {
+  list-style: none;
+  padding-left: 4rem;
+  padding-top: 0.5rem;
+  position: relative;
+}
+.story_item:not(:last-of-type) {
+  padding-bottom: 4rem;
+}
+.story_item:before {
+  content: " ";
+  display: block;
+  position: absolute;
+  background-color: #0071bc;
+  width: 5px;
+  height: calc(100% - 1.4rem);
+  top: calc(1.5rem + 0.45em);
+  left: 0.7rem;
+}
+.story_item::after {
+  content: " ";
+  display: block;
+  position: absolute;
+  /* background-color: #000; */
+  background: linear-gradient(
+    -225deg,
+    #e0f1fc,
+    #8dd6ff,
+    #fcfbd6,
+    #ffe79c,
+    #f49e78
+  );
+  width: 1.6rem;
+  height: 1.6rem;
+  border-radius: 50%;
+  top: 0.45em;
+  left: 0;
+}
+.story_title {
+  font-size: 24px;
+  font-weight: bold;
+  margin-bottom: 1rem;
+}
+.story_text {
+  font-size: 16px;
+  line-height: 1.93;
+  letter-spacing: 0.1em;
+}
+/* TOPボタン */
+.top-btn {
+  position: absolute;
+  z-index: 3;
+  right: 50%;
+  left: 45%;
+  bottom: -1300px;
+}
+.top-btn a {
+  background-color: #534741;
+  border: 2px solid #fff;
+  border-radius: 60px;
+  color: #fff;
+  display: block;
+  font-weight: bold;
+  width: 206px;
+  padding: 15px 5px;
+  text-align: center;
+}
+.top-btn a:hover {
+  background-color: #fff;
+  color: #534741;
+  border: 2px solid #534741;
 }
 
 /* ▼serviceセクション▼ */
 .service_area {
-	position: relative;
+  position: relative;
 }
 .service_back {
-	position: absolute;
-	z-index: 2;
-	width: 100%;
-}
-.service_jo {
-	position: absolute;
-	z-index: 3;
-	top: 0;
-	left: 0;
+  position: absolute;
+  z-index: 2;
+  width: 100%;
 }
 .service_title {
-	position: absolute;
-	z-index: 4;
-	font: New Astro Soft;
-	font-size: 80px;
-	top: 103px;
-	right: 118px;	
+  position: absolute;
+  z-index: 3;
+  font-family:
+    "new-astro-soft", "游ゴシック体", YuGothic, "游ゴシック Medium", "Yu Gothic Medium",
+    "游ゴシック", "Yu Gothic", sans-serif;
+  font-weight: 500;
+  font-size: 80px;
+  top: 103px;
+  right: 118px;
 }
 .service_item {
-	position: absolute;
-	z-index: 4;
-	top: 316px;
-	right: 100px;
-	left: 100px;
-	display: flex;
-	justify-content: space-around;	
+  position: absolute;
+  z-index: 3;
+  top: 316px;
+  right: 100px;
+  left: 100px;
+  display: flex;
+  justify-content: space-around;
 }
-.design {
-	width: 100%;	
+.design_area {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+/* .design {
+  width: 100%;
 }
 .cording {
-	width: 60%;
+  width: 60%;
+} */
+.service_item img {
+  height: 140px;
+  width: auto;
 }
 .cording_area {
-	display: flex;
-	flex-direction: column;
-	align-items:center ;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
 }
-.communication {
-	width: 60%;
-}
+/* .communication {
+  width: 60%;
+} */
 .communication_area {
-	display: flex;
-	flex-direction: column;
-	align-items:center ;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
 }
 .service_details {
-	padding-top: 50px;
-	font-size: 20px;
-	text-align: center;
+  padding-top: 50px;
+  font-size: 20px;
+  text-align: center;
 }
 /* スクロールjo */
 .back_img {
-	align-items: center;
-	width: 20%;
-
+  align-items: center;
+  width: 20%;
+  margin: 0 auto;
 }
 .scroll {
-	padding-top: 1200px;
-	padding-bottom: 100px;
-	
+  padding-top: 1300px;
+  padding-bottom: 100px;
 }
 
 /* ▼worksセクション▼ */
 .works_area {
-	position:relative;
+  position: relative;
+  background-color: #fff;
+  position: relative;
+  height: 726px;
+  width: 100%;
 }
 .works_back {
-	position: absolute;
-	z-index: 2;
+  position: absolute;
+  z-index: 2;
 }
 
 .w_title {
-	position: absolute;
-	z-index: 3;
-	font-size: 60px;
-	top: 120px;
-	left: 185px;
+  position: absolute;
+  z-index: 3;
+  font-family:
+    "new-astro-soft", "游ゴシック体", YuGothic, "游ゴシック Medium", "Yu Gothic Medium",
+    "游ゴシック", "Yu Gothic", sans-serif;
+  font-weight: 500;
+  font-size: 60px;
+  top: 120px;
+  left: 185px;
 }
 .works_about {
-	position :absolute;
-	z-index: 3;
-	font-size: 14px;
-	line-height: 2;
-	letter-spacing: 0.1em;
-	top: 230px;
-	left: 185px;
+  position: absolute;
+  z-index: 3;
+  font-size: 14px;
+  line-height: 2;
+  letter-spacing: 0.1em;
+  top: 230px;
+  left: 185px;
 }
-.detail-btn {
-	position: absolute;
-	z-index: 3;
-	top: 363px;
-	left: 185px;
+/* view allボタン */
+.all-btn {
+  position: absolute;
+  z-index: 3;
+  top: 363px;
+  left: 185px;
 }
-.detail-btn {
-	background-color: #534741;
-	border: 2px solid #fff;
-   	border-radius: 60px;
-	color: #fff;
-	display: block;
-	font-weight: bold;
-	width: 206px;
-	padding:15px 5px;
-	text-align: center;
+.all-btn a {
+  background-color: #534741;
+  border: 2px solid #fff;
+  border-radius: 60px;
+  color: #fff;
+  display: block;
+  font-weight: bold;
+  width: 206px;
+  padding: 15px 5px;
+  text-align: center;
 }
-.detail-btn.reverse:hover {
-	background-color: #fff;
-	color: #534741
+.all-btn a:hover {
+  background-color: #fff;
+  color: #534741;
+  border: 2px solid #534741;
 }
+
+/* 矢印ボタン */
+.btn_area {
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  margin: 15px 0 0;
+  position: relative;
+}
+
+.prev-arrow,
+.next-arrow {
+  display: block;
+  width: 50px;
+  height: 50px;
+  background: #534741;
+  border-radius: 50%;
+  transition: all .3s ease;
+  cursor: pointer;
+  position:relative;
+}
+
+.prev-arrow {
+  transform: rotate(180deg);
+  margin-right: 20px;
+}
+
+.prev-arrow::before,
+.next-arrow::before{
+  position:absolute;
+  content: "";
+  width:10px;
+  height:10px;
+  border-right: 2px solid #FFF;
+  border-top: 2px solid #FFF;
+  top:0;
+  bottom:0;
+  left:0;
+  right:0;
+  margin:auto;
+  transform:rotate(45deg);
+}
+
 
 /* ▼worksカード▼ */
 .works_01 {
-	position:absolute;
-	z-index: 6;
-	left: 658px;
-	top: 142px;
-	background-color: #fff;
-	border: 2px solid #666666;
-	border-radius: 15px;
-	padding: 16px 32px;
+  position: absolute;
+  z-index: 6;
+  left: 658px;
+  top: 142px;
+  background-color: #fff;
+  border: 2px solid #666666;
+  border-radius: 15px;
+  padding: 16px 32px;
 }
 .works_02 {
-	position:absolute;
-	z-index: 5;
-	left: 786px;
-	top: 171px;
-	background-color: #fff;
-	border: 2px solid #666666;
-	border-radius: 15px;
-	padding: 16px 40px;
+  position: absolute;
+  z-index: 5;
+  left: 786px;
+  top: 171px;
+  background-color: #fff;
+  border: 2px solid #666666;
+  border-radius: 15px;
+  padding: 16px 40px;
 }
 .works_03 {
-	position:absolute;
-	z-index: 4;
-	left: 914px;
-	top: 200px;
-	background-color: #fff;
-	border: 2px solid #666666;
-	border-radius: 15px;
-	padding: 16px 40px;
+  position: absolute;
+  z-index: 4;
+  left: 914px;
+  top: 200px;
+  background-color: #fff;
+  border: 2px solid #666666;
+  border-radius: 15px;
+  padding: 16px 40px;
 }
 .works_04 {
-	position:absolute;
-	z-index: 3;
-	left: 1042px;
-	top: 231px;
-	background-color: #fff;
-	border: 2px solid #666666;
-	border-radius: 15px;
-	padding: 16px 40px;
+  position: absolute;
+  z-index: 3;
+  left: 1042px;
+  top: 231px;
+  background-color: #fff;
+  border: 2px solid #666666;
+  border-radius: 15px;
+  padding: 16px 40px;
 }
 .card_area {
-	display: flex;
-	justify-content: space-around;
+  display: flex;
+  justify-content: space-around;
 }
 .num {
-	font-size: 36px;
-	font-weight: bold;
+  font-size: 36px;
+  font-weight: bold;
 }
 .category {
-	font-size: 17px;
-	text-align: right;
-	padding-top: 8px;
-	padding-bottom: 35px;
+  font-size: 17px;
+  text-align: right;
+  padding-top: 8px;
+  padding-bottom: 35px;
 }
 .works_img {
-	border: 0.5px solid #333
+  border: 0.5px solid #333;
 }
 .works_detail {
-	font-size: 16px;
-	padding-top: 24px;
-	padding-bottom: 14px;
+  font-size: 16px;
+  padding-top: 24px;
+  padding-bottom: 14px;
 }
 .to-works {
-	width: 30%;
-	text-align: right;
+  width: 30%;
+  text-align: right;
+  position: absolute;
+  bottom: 12px;
+  right: 20px;
+}
+.card_area li {
+  aspect-ratio: 309 / 403;
+  width: 100%;
+  max-width: 309px;
+  width: 100%;
+  height: 403px;
+}
+
+/* ▼--Thankyouセクション--▼ */
+body.thanks {
+  background: linear-gradient(
+    -225deg,
+    #e0f1fc,
+    #8dd6ff,
+    #00ffff,
+    #0071bc,
+  );
+  text-align: center;
+}
+#thankyou h1 {
+  position: absolute;
+  z-index: 2;
+  left: 0;
+  right: 0;
+  top: 200px;
+  margin: 0 auto;
+  font-size: 35px;
+}
+.sentence {
+  position: absolute;
+  z-index: 2;
+  left: 0;
+  right: 0;
+  top: 400px;
+  margin: 0 auto;
+  font-size: 16px;
+}
+#thankyou .top-btn {
+  position: absolute;
+  z-index: 2;
+  right: 0;
+  left: 0;
+  bottom: 180px;
+  margin: 0 auto;
+}
+.thanks_copy {
+  font-size: 14px;
+  color: #fff;
+  text-align: center;
 }
 /* ▼ズーム▼ */
 .zoom {
-	padding-top: 800px;
-	padding-bottom: 100px;
-	align-items: center;
-}
+  padding: 50px 100px;
+  align-items: center;
+}s
 
 /* ▼contactセクション▼ */
 .contact_area {
-	align-items: center;
+  align-items: center;
 }
 .c_title {
-	font-size: 60px;
-	color:#fff;
-	padding-bottom: 50px;
-	text-align: center;
+  font-size: 60px;
+  font-family:
+    "new-astro-soft", "游ゴシック体", YuGothic, "游ゴシック Medium", "Yu Gothic Medium",
+    "游ゴシック", "Yu Gothic", sans-serif;
+  font-weight: 500;
+  color: #fff;
+  padding-bottom: 50px;
+  text-align: center;
 }
 .contact_detail {
-	font-size: 14px;
-	color:#534741;
-	font-weight: bold;
-	padding-bottom: 40px;
-	text-align: center;
+  font-size: 14px;
+  color: #534741;
+  font-weight: bold;
+  padding-bottom: 40px;
+  text-align: center;
 }
 .c-form {
-	max-width: 600px;
-	margin: 0 auto;
+  max-width: 600px;
+  margin: 0 auto;
 }
 .c-form_item {
-	display: flex;
-	flex-wrap: wrap;
-	justify-content: space-evenly;
-	margin-bottom: 20px;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-evenly;
+  margin-bottom: 20px;
 }
 .c-form_label,
 .c-form_input {
-	padding: 10px;
+  padding: 10px;
 }
 .c-form_label {
-	width: 90%;
+  width: 90%;
 }
 .c-form_input {
-	width: 90%;
-	font-size: 16px;
-	border: solid 1px #333;
-	border-radius: 4px;
+  width: 90%;
+  font-size: 16px;
+  border: solid 1px #333;
+  border-radius: 4px;
 }
 .c-form_input:focus-visible {
-	outline: green auto 1px;
+  outline: green auto 1px;
 }
 .c-form_required {
-	color: #fff;
-	background-color: #534741;
-	border-radius: 4px;
-	padding: 5px 5px;
-	margin: 0 0 0 18px;
+  color: #fff;
+  background-color: #534741;
+  border-radius: 4px;
+  padding: 5px 5px;
+  margin: 0 0 0 18px;
 }
 textarea.c-form_input {
-	height: 160px;
+  height: 160px;
 }
 .c-form_submit {
-	text-align: center;
+  text-align: center;
 }
 .c-form_submit button {
-	font-size: 18px;
-	font-weight: bold;
-	color: #fff;
-	background-color: #534741;
-	border-radius: 4px;
-	padding: 5px 32px;
-	transition: 0.4s;
-	cursor: pointer;
+  font-size: 18px;
+  font-weight: bold;
+  color: #fff;
+  background-color: #534741;
+  border-radius: 4px;
+  padding: 5px 32px;
+  transition: 0.4s;
+  cursor: pointer;
 }
 .c-form_submit button:hover {
-	color: #534741;
-	background-color: transparent;
+  color: #534741;
+  background-color: transparent;
 }
 
 @media (min-width: 640px) {
-	.c-form_item {
-		flex-wrap: nowrap;
-	}
-	.c-form_label {
-		width: 40%;
-	}
-	.c-form_input {
-		width: 55%;
-	}
+  .c-form_item {
+    flex-wrap: nowrap;
+  }
+  .c-form_label {
+    width: 40%;
+  }
+  .c-form_input {
+    width: 55%;
+  }
 }
 /* ▼footerセクション▼ */
-.footer_navitem {
-	padding-top: 183px;
-	display: flex;
-	justify-content: center;
-	gap:70px;
+.footer_nav ul {
+  display: flex;
+  justify-content: center;
+  gap: 70px;
+  padding-top: 183px;
+}
+.footer_nav a {
+  font-family:
+    "new-astro-soft", "游ゴシック体", YuGothic, "游ゴシック Medium", "Yu Gothic Medium",
+    "游ゴシック", "Yu Gothic", sans-serif;
+  font-weight: 300;
 }
 .copy {
-	font-size: 14px;
-	color: #fff;
-	text-align: center;
-	padding-top: 134px;
-	padding-bottom: 110px;
+  font-size: 14px;
+  color: #fff;
+  text-align: center;
+  margin: 105px 111px
 }

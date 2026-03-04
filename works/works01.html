@@ -1,0 +1,175 @@
+<!doctype html>
+<html lang="ja">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Jodo Miyuu Portfolio</title>
+    <!-- ▼リセットcss読み込み▼ -->
+    <link rel="stylesheet" href="../CSS/reset.css" />
+    <!-- ▼スタイルcss読み込み▼ -->
+    <link rel="stylesheet" href="../CSS/style.css" />
+    <link rel="stylesheet" href="../CSS/works.css" />
+    <!-- ▼Adobe fonto読み込み▼ -->
+    <script>
+      (function (d) {
+        var config = {
+            kitId: "kju5aex",
+            scriptTimeout: 3000,
+            async: true,
+          },
+          h = d.documentElement,
+          t = setTimeout(function () {
+            h.className =
+              h.className.replace(/\bwf-loading\b/g, "") + " wf-inactive";
+          }, config.scriptTimeout),
+          tk = d.createElement("script"),
+          f = false,
+          s = d.getElementsByTagName("script")[0],
+          a;
+        h.className += " wf-loading";
+        tk.src = "https://use.typekit.net/" + config.kitId + ".js";
+        tk.async = true;
+        tk.onload = tk.onreadystatechange = function () {
+          a = this.readyState;
+          if (f || (a && a != "complete" && a != "loaded")) return;
+          f = true;
+          clearTimeout(t);
+          try {
+            Typekit.load(config);
+          } catch (e) {}
+        };
+        s.parentNode.insertBefore(tk, s);
+      })(document);
+    </script>
+  </head>
+
+  <body>
+    <header id="header">
+      <nav class="header_nav">
+        <ul>
+          <li><a href="#about">ABOUT</a></li>
+          <li><a href="#works">WORKS</a></li>
+          <li><a href="#contact">CONTACT</a></li>
+        </ul>
+      </nav>
+    </header>
+    <!-- ============ここにコンテンツを書く============ -->
+    <section id="works_01">
+      <h1>WORKS</h1>
+      <div class="works_page">
+        <img src="../images/1x/works01_single.png" alt="">
+        <div class="works_text">
+          <p class="works_title">スマートフォン学割プラン訴求バナー</p>
+          <div class="text_item">
+            <div class="text_left">
+              <p class="caption">● 制作意図：</p>
+              <p class="caption_text">春らしい印象が目に留まるよう、全体的にピンク色で統一しました。
+                                      テクスチャを感じる背景にすることで、色味をそろえつつも表情が出るよう工夫しました。
+                                      ターゲットである学生やその保護者の目に止まるよう、価格を一番大きく見せました。
+                                      そのまま視線をおとしたところに詳細を配置することで自然とプランの内容を知ることができるよう誘導しました。
+                                    </p>
+            </div>
+            <ul class="text_right">
+              <li class="item_list">
+                <p class="list_left">● 制作期間：</p>
+                <p class="list_right">10 日</p>
+              <li class="item_list">
+                <p class="list_left">● 担当範囲：</p>
+                <p class="list_right">デザイン</p>
+              </li>
+              <li class="item_list">
+                <p class="list_left">● 使用ツール：</p>
+                <p class="list_right"></p>Adobe Illustrator<br>Adobe Photoshop</p>
+              </li>
+            </ul>
+            </div>
+          </div>
+        <img src="../images/1x/works_mobileshop_mockup.png" alt="">
+      </div>
+       <!-- works一覧ページボタン -->
+       <div class="workspage_all-btn">
+            <a href="works.html">view all</a>
+     </div>
+    </section>  
+    <!-- ============================================ -->
+     <div class="back_img">
+      <img class="zoom" src="../images/1x/contact_jo.png" alt="" />
+    </div>
+    <!-- contactセクション -->
+    <section id="contact">
+      <div class="contact_area">
+        <h3 class="c_title">CONTACT</h3>
+        <p class="contact_detail">
+          お仕事の依頼やお問い合わせは下記よりお願いいたします。お気軽にご相談ください。
+        </p>
+      </div>
+
+      <form
+        class="c-form"
+        action="https://docs.google.com/forms/u/0/d/e/1FAIpQLSdwdESwhHhAxGPRSBtr7klNbWAbdW4nmoYdu7Y2v95YxGDTSw/formResponse"
+        method="POST"
+      >
+        <div class="c-form_item">
+          <label class="c-form_label" for="field-name"
+            >お名前
+            <span class="c-form_required">必須</span>
+          </label>
+          <input
+            name="entry.280174712"
+            class="c-form_input"
+            id="feild-name"
+            placefolder="例：山田 花子"
+            type="text"
+            required="required"
+          />
+        </div>
+
+        <div class="c-form_item">
+          <label class="c-form_label" for="field-mail"
+            >メールアドレス
+            <span class="c-form_required">必須</span>
+          </label>
+          <input
+            name="entry.286176098"
+            class="c-form_input"
+            id="field-mail"
+            placeholder="aaaaaaa@aaaaa.co.jp"
+            type="email"
+            required="required"
+          />
+        </div>
+
+        <div class="c-form_item">
+          <label class="c-form_label" for="field-message"
+            >お問い合わせ内容</label
+          >
+          <textarea
+            name="entry.5281731"
+            class="c-form_input"
+            id="field-message"
+            placeholder="お気軽にご記入ください。"
+          ></textarea>
+        </div>
+
+        <div class="c-form_submit">
+          <button type="submit">送信する</button>
+        </div>
+      </form>
+    </section>
+    <!-- footerセクション -->
+    <footer id="footer">
+      <div class="footer_area">
+          <nav class="footer_nav">
+        <ul>
+          <li><a href="about_me.html">ABOUT</a></li>
+          <li><a href="works.html">WORKS</a></li>
+          <li><a href="#contact">CONTACT</a></li>
+        </ul>
+      </nav>
+        <div class="copy_area">
+          <p class="copy">©︎Jodo Miyuu Portofolio site,Ltd.</p>
+        </div>
+      </div>
+    </footer>
+  </body>
+</html>

@@ -1,0 +1,181 @@
+@charset "utf-8";
+
+body {
+  background: linear-gradient(
+    -225deg,
+    #e0f1fc,
+    #8dd6ff,
+    #fcfbd6,
+    #ffe79c,
+    #f49e78
+  );
+   font-family:
+    "游ゴシック体", YuGothic, "游ゴシック Medium", "Yu Gothic Medium",
+    "游ゴシック", "Yu Gothic", sans-serif;
+  font-weight: 500;
+}
+
+
+/* ▼--header--▼ */
+.header_nav ul {
+  display: flex;
+  justify-content: end;
+  gap: 70px;
+  padding-top: 20px;
+}
+.header_nav a {
+  font-size: 25px;
+  font-family:
+    "new-astro-soft", "游ゴシック体", YuGothic, "游ゴシック Medium", "Yu Gothic Medium",
+    "游ゴシック", "Yu Gothic", sans-serif;
+  font-weight: 300;
+}
+/* ▼--worksセクション--▼ */
+h1 {
+  font-size: 47px;
+  font-family:
+    "new-astro-soft", "游ゴシック体", YuGothic, "游ゴシック Medium", "Yu Gothic Medium",
+    "游ゴシック", "Yu Gothic", sans-serif;
+  font-weight: 400;
+  padding-top: 200px;
+  text-align: center;
+}
+/* #works.works_area {
+  display:  none;
+} */
+.to-works  {
+  display: none;
+}
+
+.banner li {
+  width: 100%;
+  max-width: 309px;
+  height: 403px;
+  background-color: #fff;
+  border: 2px solid #666666;
+  border-radius: 15px;
+  padding: 16px 20px;  
+  margin-top: 60px;
+}
+.banner_item {
+  display: flex;
+  align-content: space-around;
+  flex-wrap: wrap;
+  width: 50%;
+  margin-top: 60px;
+}
+.banner_img {
+  width: 80%;
+  align-items: center;
+}
+
+.website li {
+  width: 100%;
+  max-width: 400px;
+  height: 563px;
+  background-color: #fff;
+  border: 2px solid #666666;
+  border-radius: 15px;
+  padding: 16px 10px;
+  margin-top: 60px;
+}
+.website_item {
+  align-items: center; 
+}
+.website img {
+  border: none;
+}
+/* topボタン */
+.works_top-btn {
+  margin: 74px 97px;
+  align-items: center;
+}
+.works_top-btn a {
+  background-color: #534741;
+  border: 2px solid #fff;
+  border-radius: 60px;
+  color: #fff;
+  display: block;
+  font-weight: bold;
+  width: 206px;
+  padding: 15px 5px;
+  text-align: center;
+}
+.works-top-btn a:hover {
+  background-color: #fff;
+  color: #534741;
+  border: 2px solid #534741;
+}
+.works_copy {
+  font-size: 14px;
+  color: #fff;
+  text-align: center;
+  margin: 105px 111px;
+}
+/* ▼--works01ページ--▼ */
+.works_page img {
+  width: 40%;
+}
+.works_page {
+  padding-top: 100px;
+  margin: 0 auto; 
+}
+.works_text {
+  margin: 0 auto;
+}
+.works_title {
+  margin: 30px 0px 30px 291px;
+  border-left: 5px solid #666666;
+  padding-left: 17px;
+  font-size: 20px;
+}
+.text_left {
+  margin-left: 200px;
+  font-size: 16px;
+}
+
+.caption_text {
+  padding: 26px 33px 49px 0;
+  line-height: 1.92;
+  letter-spacing: 0.1em;
+}
+.text_item {
+  display: flex;
+  justify-content: center;
+}
+.text_right {
+  border-left: 2px solid #666666;
+  padding-left: 26px;
+  font-size: 16px;
+}
+.item_list {
+  display: flex;
+  max-width: 285px;
+  margin: 0 auto 26px;
+}
+.list_left {
+  padding-right: 27px;
+}
+
+/* works一覧ページボタン */
+.workspage_all-btn a {
+  background-color: #534741;
+  border: 2px solid #fff;
+  border-radius: 60px;
+  color: #fff;
+  display: block;
+  font-weight: bold;
+  width: 206px;
+  padding: 15px 5px;
+  text-align: center;
+}
+.workspage_all-btn a:hover {
+  background-color: #fff;
+  color: #534741;
+  border: 2px solid #534741;
+}
+.workspage_all-btn {
+  padding-top: 304px;
+  padding-bottom: 350px;
+  align-items: center;
+}
