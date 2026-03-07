@@ -21,9 +21,9 @@ dl {
   padding: 0;
   line-height: 1;
   color: #4f260b;
-  font-family: "A1 Mincho", "游明朝", YuMincho, "Hiragino Mincho ProN W3",
-    "ヒラギノ明朝 ProN W3", "Hiragino Mincho ProN", "HG明朝E", "ＭＳ Ｐ明朝",
-    "ＭＳ 明朝", serif;
+  font-family:
+    "游ゴシック体", YuGothic, "游ゴシック Medium", "Yu Gothic Medium",
+    "游ゴシック", "Yu Gothic", sans-serif;
   font-feature-settings: "palt";
   box-sizing: border-box;
 }

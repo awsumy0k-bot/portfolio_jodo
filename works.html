@@ -11,15 +11,36 @@
     <link rel="stylesheet" href="./CSS/works.css" />
     <!-- ▼Adobe fonto読み込み▼ -->
     <script>
-   (function(d) {
-    var config = {
-      kitId: 'kju5aex',
-      scriptTimeout: 3000,
-      async: true
-    },
-    h=d.documentElement,t=setTimeout(function(){h.className=h.className.replace(/\bwf-loading\b/g,"")+" wf-inactive";},config.scriptTimeout),tk=d.createElement("script"),f=false,s=d.getElementsByTagName("script")[0],a;h.className+=" wf-loading";tk.src='https://use.typekit.net/'+config.kitId+'.js';tk.async=true;tk.onload=tk.onreadystatechange=function(){a=this.readyState;if(f||a&&a!="complete"&&a!="loaded")return;f=true;clearTimeout(t);try{Typekit.load(config)}catch(e){}};s.parentNode.insertBefore(tk,s)
-  })(document);
-</script>
+      (function (d) {
+        var config = {
+            kitId: "kju5aex",
+            scriptTimeout: 3000,
+            async: true
+          },
+          h = d.documentElement,
+          t = setTimeout(function () {
+            h.className =
+              h.className.replace(/\bwf-loading\b/g, "") + " wf-inactive";
+          }, config.scriptTimeout),
+          tk = d.createElement("script"),
+          f = false,
+          s = d.getElementsByTagName("script")[0],
+          a;
+        h.className += " wf-loading";
+        tk.src = "https://use.typekit.net/" + config.kitId + ".js";
+        tk.async = true;
+        tk.onload = tk.onreadystatechange = function () {
+          a = this.readyState;
+          if (f || (a && a != "complete" && a != "loaded")) return;
+          f = true;
+          clearTimeout(t);
+          try {
+            Typekit.load(config);
+          } catch (e) {}
+        };
+        s.parentNode.insertBefore(tk, s);
+      })(document);
+    </script>
   </head>
 
   <body>
@@ -31,95 +52,183 @@
           <li><a href="#contact">CONTACT</a></li>
         </ul>
       </nav>
-      
     </header>
     <!-- ============ここにコンテンツを書く============ -->
     <section id="works_all">
       <h1>WORKS</h1>
-      <div class="banner">
-        <ul class="banner_item">
+      <div class="works">
+        <ul class="works_item">
           <li class="work_all_01">
-            <p class="num">01</p>
+            <a href="./works/works01.html">
+              <p class="num">01</p>
               <p class="category">banner design</p>
-              <img class="banner_img"src="./images/1x/works_mobileshop.png"
-              alt=""/>
-              <p class="works_detail">スマートフォン割引プラン<br/>訴求バナー</p>
-              <img
-                class="to-works"
-                src="./images/1x/to_works.png"
-                alt=""/>
+              <div class="works-sumb">
+                <img
+                  class="works_img"
+                  src="./images/1x/works_mobileshop.png"
+                  alt=""
+                />
+              </div>
+              <p class="works_detail">
+                スマートフォン割引プラン<br />訴求バナー
+              </p>
+              <img class="to-works" src="./images/1x/to_works.png" alt="" />
+            </a>
           </li>
           <li class="works_all_02">
+            <a href="#">
               <p class="num">02</p>
               <p class="category">banner design</p>
-              <img class="banner_img" src="./images/1x/worksall_02_pc.png" 
-              alt="" />
-              <p class="works_detail">アイスクリームショップ限定商品<br/>SNS用広告</p>
-              <img class="to-works"src="./images/1x/to_works.png"
-              alt=""/>
-            </li>
-            <li class="works_all_03">
+              <div class="works-sumb">
+                <img
+                  class="works_img"
+                  src="./images/1x/worksall_02_pc.png"
+                  alt=""
+                />
+              </div>
+              <p class="works_detail">
+                アイスクリームショップ限定商品<br />SNS用広告
+              </p>
+              <img class="to-works" src="./images/1x/to_works.png" alt="" />
+            </a>
+          </li>
+          <li class="works_all_03">
+            <a href="#">
               <p class="num">03</p>
               <p class="category">banner design</p>
-              <img class="banner_img" src="./images/1x/worksall_03_pc.png" 
-              alt="" />
-              <p class="works_detail">ハンバーガーショップ新商品<br/>SNS用広告</p>
-              <img class="to-works"src="./images/1x/to_works.png"
-              alt=""/>
-            </li>
-            <li class="works_all_04">
+              <div class="works-sumb">
+                <img
+                  class="works_img"
+                  src="./images/1x/worksall_03_pc.png"
+                  alt=""
+                />
+              </div>
+              <p class="works_detail">
+                ハンバーガーショップ新商品<br />SNS用広告
+              </p>
+              <img class="to-works" src="./images/1x/to_works.png" alt="" />
+            </a>
+          </li>
+          <li class="works_all_04">
+            <a href="#">
               <p class="num">04</p>
               <p class="category">website design</p>
-              <img class="works_img" src="./images/1x/worksall_04_pc.png" 
-              alt="" />
-              <p class="works_detail">ハンバーガーショップ新商品<br/>訴求バナー</p>
-              <img class="to-works"src="./images/1x/to_works.png"
-              alt=""/>
-            </li>
-        </ul>
-      </div>
-      <div class="website">  
-        <ul class="website_item">
+              <div class="works-sumb">
+                <img
+                  class="works_img"
+                  src="./images/1x/worksall_04_pc.png"
+                  alt=""
+                />
+              </div>
+              <p class="works_detail">
+                ハンバーガーショップ新商品<br />訴求バナー
+              </p>
+              <img class="to-works" src="./images/1x/to_works.png" alt="" />
+            </a>
+          </li>
           <li class="works_all_05">
-           <p class="num">05</p>
+            <a href="#">
+              <p class="num">05</p>
               <p class="category">website design</p>
-              <img class="works_img" src="./images/1x/worksall_05_pc.psd.png" 
-              alt="" />
-              <p class="works_detail">コワーキングスペース<br/>webサイト、スマートフォンデザイン</p>
-              <img class="to-works"src="./images/1x/to_works.png"
-              alt=""/> 
+              <img
+                class="works_img"
+                src="./images/1x/worksall_05_pc.png"
+                alt=""
+              />
+              <p class="works_detail">
+                コワーキングスペース<br />webサイト、スマートフォンデザイン
+              </p>
+              <img class="to-works" src="./images/1x/to_works.png" alt="" />
+            </a>
           </li>
           <li class="works_all_06">
-           <p class="num">06</p>
+            <a href="#">
+              <p class="num">06</p>
               <p class="category">website design</p>
-              <img class="works_img" src="./images/1x/worksall_06_pc.psd.png" 
-              alt="" />
-              <p class="works_detail">美容室webサイトリニューアル<br/>webサイトデザイン</p>
-              <img class="to-works"src="./images/1x/to_works.png"
-              alt=""/> 
+              <img
+                class="works_img"
+                src="./images/1x/worksall_06_pc.png"
+                alt=""
+              />
+              <p class="works_detail">
+                美容室webサイトリニューアル<br />webサイトデザイン
+              </p>
+              <img class="to-works" src="./images/1x/to_works.png" alt="" />
+            </a>
           </li>
           <li class="works_all_07">
-           <p class="num">07</p>
+            <a href="#">
+              <p class="num">07</p>
               <p class="category">website design</p>
-              <img class="works_img" src="./images/1x/worksall_07_pc.psd.png" 
-              alt="" />
-              <p class="works_detail">カフェwebサイト<br/>webサイト、スマートフォン コーディングン</p>
-              <img class="to-works"src="./images/1x/to_works.png"
-              alt=""/> 
+              <img
+                class="works_img"
+                src="./images/1x/worksall_07_pc.png"
+                alt=""
+              />
+              <p class="works_detail">
+                カフェwebサイト<br />webサイト、スマートフォン コーディング
+              </p>
+              <img class="to-works" src="./images/1x/to_works.png" alt="" />
+            </a>
           </li>
         </ul>
       </div>
-<!-- TOPボタン -->
-      <div class="works_top-btn">
-            <a href="index.html">TOP</a>
-      </div>
+     
 
+      <!-- <div class="website">
+        <ul class="website_item">
+          <li class="works_all_05">
+            <p class="num">05</p>
+            <p class="category">website design</p>
+            <img
+              class="works_img"
+              src="./images/1x/worksall_05_pc.psd.png"
+              alt=""
+            />
+            <p class="works_detail">
+              コワーキングスペース<br />webサイト、スマートフォンデザイン
+            </p>
+            <img class="to-works" src="./images/1x/to_works.png" alt="" />
+          </li>
+          <li class="works_all_06">
+            <p class="num">06</p>
+            <p class="category">website design</p>
+            <img
+              class="works_img"
+              src="./images/1x/worksall_06_pc.psd.png"
+              alt=""
+            />
+            <p class="works_detail">
+              美容室webサイトリニューアル<br />webサイトデザイン
+            </p>
+            <img class="to-works" src="./images/1x/to_works.png" alt="" />
+          </li>
+          <li class="works_all_07">
+            <p class="num">07</p>
+            <p class="category">website design</p>
+            <img
+              class="works_img"
+              src="./images/1x/worksall_07_pc.psd.png"
+              alt=""
+            />
+            <p class="works_detail">
+              カフェwebサイト<br />webサイト、スマートフォン コーディングン
+            </p>
+            <img class="to-works" src="./images/1x/to_works.png" alt="" />
+          </li>
+        </ul>
+      </div> -->
+      <!-- TOPボタン -->
+      <div class="works_top-btn">
+        <a href="index.html">TOP</a>
+      </div>
     </section>
     <!-- ============================================ -->
-     <div class="back_img">
-      <img class="zoom" src="./images/1x/contact_jo.png" alt="" />
+     <!-- 拡大無しjo -->
+    <div class="zoom">
+      <img class="zoom_jo" src="./images/svg/contact_jo_ol.svg" alt="" />
     </div>
- <!-- contactセクション -->
+    <!-- contactセクション -->
     <section id="contact">
       <div class="contact_area">
         <h3 class="c_title">CONTACT</h3>
@@ -184,17 +293,35 @@
     <!-- footerセクション -->
     <footer id="footer">
       <div class="footer_area">
-          <nav class="footer_nav">
-        <ul>
-          <li><a href="about_me.html">ABOUT</a></li>
-          <li><a href="works.html">WORKS</a></li>
-          <li><a href="#contact">CONTACT</a></li>
-        </ul>
-      </nav>
+        <nav class="footer_nav">
+          <ul>
+            <li><a href="about_me.html">ABOUT</a></li>
+            <li><a href="works.html">WORKS</a></li>
+            <li><a href="#contact">CONTACT</a></li>
+          </ul>
+        </nav>
         <div class="copy_area">
           <p class="copy">©︎Jodo Miyuu Portofolio site,Ltd.</p>
         </div>
       </div>
     </footer>
- </body>
+
+    <!-- ▼js読み込み -->
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery.matchHeight/0.7.2/jquery.matchHeight-min.js"></script>
+    <script src="./js/script.js">
+
+    // ハンバーガー
+   $(function() {
+      $(".hamburger").click(function(){
+      $(".hamburger").toggleClass("open");
+      $(".header__nav-sp").fadeToggle();
+      });
+    
+   });
+  
+    </script>
+
+
+  </body>
 </html>

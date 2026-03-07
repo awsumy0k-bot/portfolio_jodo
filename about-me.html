@@ -31,6 +31,17 @@
           <li><a href="#contact">CONTACT</a></li>
         </ul>
       </nav>
+      <div class="hamburger">
+      <span></span>
+   </div>
+     <nav class="header_nav-sp">
+        <ul>
+         <li><a href="about_me.html">ABOUT</a></li>
+          <li><a href="works.html">WORKS</a></li>
+          <li><a href="#contact">CONTACT</a></li>
+        </ul>
+     </nav>
+   </div>
     </header>
     <!-- ============ここにコンテンツを書く============ -->
     <section id="about">
@@ -47,7 +58,10 @@
                 想いを伝える努力を惜しまないところが強みです。</p>
         </div>
         <div class="about_pic">
-            <img class="me_pic" src="./images/1x/about_me.png" alt="" />
+          <picture>
+            <source srcset="./images/1x/sp_about_me.png" media="(max-width:768px)" />
+            <img src="./images/1x/about_me.png" alt="" />
+          </picture>
         </div>
     </div>
     <div class="about_back">
@@ -97,9 +111,9 @@
     </section>
     <!-- ============================================ -->
      
-    <!-- スクロ－ルで拡大Jo配置? -->
-    <div class="back_img">
-      <img class="zoom" src="./images/1x/contact_jo.png" alt="" />
+    <!-- 拡大無しjo -->
+    <div class="zoom">
+      <img class="zoom_jo" src="./images/svg/contact_jo_ol.svg" alt="" />
     </div>
 
  
@@ -180,5 +194,18 @@
         </div>
       </div>
     </footer>
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/slick-carousel@1.8.1/slick/slick.min.js"></script>
+   <script>
+    // ハンバーガー
+   $(function() {
+      $(".hamburger").click(function(){
+      $(".hamburger").toggleClass("open");
+      $(".header__nav-sp").fadeToggle();
+      });
+    
+   });
+   </script>
+
  </body>
 </html>
