@@ -29,6 +29,86 @@ body {
     "Yu Gothic Medium", "游ゴシック", "Yu Gothic", sans-serif;
   font-weight: 300;
 }
+.hamburger,
+.header_nav-sp {
+  display: none;
+}
+@media screen and (max-width: 1100px) {
+  .header_nav {
+    display: none;
+  }
+  .hamburger {
+    display: block;
+    width: 30px;
+    height: 30px;
+    position: absolute;
+    top: 10px;
+    right: 10px;
+    z-index: 99999;
+    cursor: pointer;
+  }
+  .hamburger span {
+    position: absolute;
+    width: 100%;
+    height: 3px;
+    background-color: #fff;
+    top: 13px;
+    transition: 0.3s;
+  }
+  .hamburger span::before {
+    content: "";
+    position: absolute;
+    width: 100%;
+    height: 3px;
+    background-color: #fff;
+    top: -13px;
+    transition: 0.3s;
+  }
+  .hamburger span::after {
+    content: "";
+    position: absolute;
+    width: 100%;
+    height: 3px;
+    background-color: #fff;
+    bottom: -13px;
+    transition: 0.3s;
+  }
+  .open span {
+    background-color: transparent;
+  }
+  .open span::before {
+    transform: rotate(45deg);
+    top: 0;
+  }
+  .open span::after {
+    transform: rotate(-45deg);
+    bottom: 0;
+  }
+  .header_nav-sp {
+    z-index: 99998;
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100vh;
+    background-color: #8dd6ff;
+  }
+  .header_nav-sp a {
+    color: #fff;
+    font-family:
+      "游ゴシック体", YuGothic, "游ゴシック Medium", "Yu Gothic Medium",
+      "游ゴシック", "Yu Gothic", sans-serif;
+    font-weight: bold;
+  }
+  .header_nav-sp ul {
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+  }
+}
 /* ▼--worksセクション--▼ */
 h1 {
   font-size: 47px;
@@ -148,22 +228,29 @@ h1 {
 }
 
 @media screen and (max-width: 768px) {
-    #works_all h1 {
-      font-size: 30px;
-    }
-    .works_item {
-      display: flex;
-      flex-direction: column;
-      align-items: center;
-
-    }
-      
-    }
-
-
-
-
-
+  #works_all h1 {
+    font-size: 30px;
+  }
+  .works_item {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+  }
+  .works li {
+    aspect-ratio: 430 / 480;
+    width: 90%;
+    height: auto;
+  }
+  .works .works_all_05,
+  .works .works_all_06,
+  .works .works_all_07 {
+    max-width: 430px;
+    width: 90%;
+  }
+  .works .works_all_04 img {
+    width: 90%;
+  }
+}
 
 /* topボタン */
 .works_top-btn {
@@ -214,7 +301,8 @@ h1 {
   margin: 30px 0px;
   border-left: 5px solid #666666;
   padding-left: 17px;
-  font-size: 20px;
+  font-size: 25px;
+  font-weight: 700;
 }
 
 .caption_text {
@@ -245,32 +333,77 @@ h1 {
 .list_left {
   padding-right: 27px;
 }
+@media screen and (max-width: 768px) {
+  .works_title {
+    text-align: center;
+    border: none;
+    font-weight: bold;
+  }
+  .text_item {
+    display: flex;
+    flex-direction: column-reverse;
+    justify-content: start;
+    align-items: start;
+    gap: 30px;
+    }
+  .text_right {
+    border-left: none;
+    text-align: center;
+    border-bottom: solid 2px;
+    /* margin: 0 auto; */
+    padding-left: 0;
+    width: 100%;
+  }
+  .text_left {
+    text-align: left;
+    width: 100%;
+  }
+  .item_list {
+    margin: 0 0 26px 0;
+  }
+}
+/* works02,03ページ */
+.worksmoc_sp {
+  max-width: 200px;
+  width: 100%;
+  height: auto;
+  text-align: center;
+}
+/* #works_02 .works_page .works_img {
+  max-width: 500px;
+  width: 100%;
+  height: auto;
+  max-height: none;
+} */
+ /* ▼works05～07ページ▼ */
+.website_full {
+  max-width: 500px;
+  width: 100%;
+  height: auto;
+  }
+.website_full_sp {
+  max-width: 100px;
+  width: 100%;
+  height: auto;
+  }
+.full_page {
+  display: flex;
+  justify-content: space-around;
+  padding-top: 30px;
+}
 
 @media screen and (max-width: 768px) {
-    .works_title {
-      text-align: center;
-      border: none;
-      font-weight: bold;
-    }
-     .text_item {
-      display: flex;
-      flex-direction: column-reverse;
-  
-    }
-    .text_right {
-      border-left: none;
-      text-align: center;
-      border-bottom: solid 2px;
-      margin: 0 auto;
-    }
-    .text-left {
-      text-align: center;
-
-    } 
-
-    }
-
-  
+  .website_full {
+    max-width: 200px;
+    width: 100%;
+    height: auto;
+  }
+  .website_full_sp {
+    max-width: 60px;
+    width: 100%;
+    height: auto;
+  }
+}
 
 /* works一覧ページボタン */
 .workspage_all-btn a {

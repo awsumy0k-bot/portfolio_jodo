@@ -54,96 +54,157 @@
   </head>
 
   <body>
-    <header id="header">
-      <nav class="header_nav">
-        <ul>
-          <li><a href="about_me.html">ABOUT</a></li>
-          <li><a href="works.html">WORKS</a></li>
-          <li><a href="#contact">CONTACT</a></li>
-        </ul>
-      </nav>
-      <div class="hamburger">
-      <span></span>
-   </div>
-     <nav class="header_nav-sp">
-        <ul>
-         <li><a href="about_me.html">ABOUT</a></li>
-          <li><a href="works.html">WORKS</a></li>
-          <li><a href="#contact">CONTACT</a></li>
-        </ul>
-     </nav>
-   </div>
-      <div class="main_visual">
-        <div class="fv_back">
-          <picture>
-            <source srcset="./images/svg/fv_thx_back_sp.svg" media="(max-width:768px)" />
-            <img src="./images/svg/fv_thx_back.svg" alt="fv_back" />
-        </picture>
+    <!-- hero-wrap: header〜parallaxをまとめて固定するラッパー -->
+    <div class="hero-wrap">
+      <header id="header">
+        <nav class="header_nav">
+          <ul>
+            <li><a href="index.html">TOP</a></li>
+            <li><a href="about-me.html">ABOUT</a></li>
+            <li><a href="works.html">WORKS</a></li>
+            <li><a href="#contact">CONTACT</a></li>
+          </ul>
+        </nav>
+        <div class="hamburger">
+          <span></span>
         </div>
-        <div class="logo">
-          <picture>
-            <source srcset="./images/1x/main_logo_sp.png" media="(max-width:768px)" />
-            <img src="./images/1x/main_logo.png" alt="fv_logo" />
-        </picture>
+        <nav class="header_nav-sp">
+          <ul>
+            <li><a href="index.html">TOP</a></li>
+            <li><a href="about-me.html">ABOUT</a></li>
+            <li><a href="works.html">WORKS</a></li>
+            <li><a href="#contact">CONTACT</a></li>
+          </ul>
+        </nav>
+
+        <div class="main_visual">
+          <div class="fv_back">
+            <picture>
+              <source
+                srcset="./images/svg/fv_thx_back_sp.svg"
+                media="(max-width:768px)"
+              />
+              <img src="./images/svg/fv_thx_back.svg" alt="fv_back" />
+            </picture>
+          </div>
+          <div class="logo">
+            <picture>
+              <source
+                srcset="./images/1x/main_logo_sp.png"
+                media="(max-width:768px)"
+              />
+              <img src="./images/1x/main_logo.png" alt="fv_logo" />
+            </picture>
+          </div>
+        </div>
+      </header>
+
+      <h1 class="top_h1">
+        間に息づくあなただけの<br
+          class="sp-only"
+        />ストーリーを<br />デザインで明確に、<br
+          class="sp-only"
+        />最適な形で届けます。
+      </h1>
+      <h2 class="top_h2">
+        <p>
+          すべてのものは、さまざまな間があって<br
+            class="sp-only"
+          />デザインを経て人に届く。
+        </p>
+        <p>
+          その間には、あなただけのストーリーが<br
+            class="sp-only"
+          />きっと存在するはず。
+        </p>
+        <p>
+          デザインによって、<br
+            class="sp-only"
+          />その物語を明確にし最適なかたちで<br
+            class="sp-only"
+          />人へとつなげます。
+        </p>
+        <p>
+          無数の選択の中から、<br
+            class="sp-only"
+          />あなただけのデザインを一緒に描きます。
+        </p>
+      </h2>
+      <!-- aboutmeボタン -->
+      <div class="about-btn">
+        <a href="about-me.html">about me</a>
       </div>
-    </header>
 
-    <h1 class="top_h1">
-      間に息づくあなただけのストーリーを<br />デザインで明確に、最適な形で届けます。
-    </h1>
-    <h2 class="top_h2">
-      <p>すべてのものは、さまざまな間があってデザインを経て人に届く。</p>
-      <p>その間には、あなただけのストーリーがきっと存在するはず。</p>
-      <p>
-        デザインによって、その物語を明確にし最適なかたちで人へとつなげます。
-      </p>
-      <p>無数の選択の中から、あなただけのデザインを一緒に描きます。</p>
-    </h2>
-    <!-- aboutmeボタン -->
-    <div class="about-btn">
-      <a href="about-me.html">about me</a>
-    </div>
-
-    <!-- serviceセクション -->
-    <section id="service">
-      <div class="service_area">
-        <picture class="service_back">
-          <source srcset="./images/svg/service_back_sp.svg" media="(max-width:768px)" />
-          <img src="./images/svg/service_back02.svg" alt="">
-        </picture>
-        <!-- <img class="service_jo" src="./images/SVG/service_jo.svg" alt=""> -->
-        <h3 class="service_title">SERVICE</h3>
-        <ul class="service_item">
-          <li class="design_area">
-            <img class="design" src="./images/1x/service_design.png" alt="" />
-            <p class="service_details">Illustrator / Photoshop</p>
-          </li>
-          <li class="cording_area">
-            <img class="cording" src="./images/1x/service_cording.png" alt="" />
-            <p class="service_details">HTML / CSS / javascript / jQuery</p>
-          </li>
-          <li class="communication_area">
-            <img
-              class="communication"
-              src="./images/1x/service_communication.png"
-              alt=""
+      <!-- serviceセクション -->
+      <section id="service">
+        <div class="service_area">
+          <svg
+            xmlns="http://www.w3.org/2000/svg"
+            id="service-logo"
+            data-name="service-logo"
+            viewBox="0 0 676.02 284.75"
+          >
+            <!-- <defs>
+              <style>
+                .cls-1 {
+                  fill: #9e9e9e;
+                }
+              </style>
+            </defs> -->
+            <g id="service-jo" data-name="service-jo">
+              <path
+                class="cls-1"
+                d="M674.07,101.13c-22.45,12.73-51.6,22.22-64.9-1.21-8.62-17.8-25.14-29.81-48.9-31.29-45.96-2.86-84.78,40.87-88.14,94.96-.25,3.95-.26,7.8-.06,11.55-17.5,10-38.65,17.76-54.59,16.77-13.82-.86-23.14-8.06-19.14-26.72l7.78-38.92,24.86-121.07L347.45,0l-13.1,38.27,49.3,3.07-34.78,169c-5.41,26.54-21.46,39.81-43.67,34.04l.04-.1c-69.96-28.34-119.85-31.15-172.67-34.12-36.99-2.08-75.23-4.23-123.67-15.64L0,232.32c51.76,12.19,91.73,14.43,130.39,16.61,51.67,2.91,96.29,5.42,160.27,31.34l.03-.08c35.75,12.9,79.07-.18,95.21-57.14,6.14,2.59,12.99,3.96,20.84,4.45,25.42,1.58,52.34-6.99,73.97-20.5,8.91,15.78,24.53,26.14,46.64,27.51,43.77,2.72,81.38-36.69,87.65-87.14,18.57,4.29,41.12.05,61-11.9l-1.95-34.33ZM575.98,138.97c-2.18,35.02-21.14,62.4-43.97,60.98-15.32-.95-21.54-17.03-20.35-36.11,2.16-34.71,21.12-62.09,43.95-60.67,15.63.97,21.56,16.72,20.37,35.79Z"
+              />
+            </g>
+          </svg>
+          <!-- <picture class="service_back">
+            <source
+              srcset="./images/svg/service_back_sp.svg"
+              media="(max-width:768px)"
             />
-            <p class="service_details">chatwork / Zoom / instaglam</p>
-          </li>
-        </ul>
-      </div>
-    </section>
+            <img src="./images/svg/service_back02.svg" alt="" />
+          </picture> -->
+          <!-- <img class="service_jo" src="./images/SVG/service_jo.svg" alt=""> -->
+          <h3 class="service_title">SERVICE</h3>
+          <ul class="service_item">
+            <li class="design_area">
+              <img class="design" src="./images/1x/service_design.png" alt="" />
+              <p class="service_details">Illustrator / Photoshop</p>
+            </li>
+            <li class="cording_area">
+              <img
+                class="cording"
+                src="./images/1x/service_cording.png"
+                alt=""
+              />
+              <p class="service_details">HTML / CSS / javascript / jQuery</p>
+            </li>
+            <li class="communication_area">
+              <img
+                class="communication"
+                src="./images/1x/service_communication.png"
+                alt=""
+              />
+              <p class="service_details">chatwork / Zoom / instaglam</p>
+            </li>
+          </ul>
+        </div>
+      </section>
 
-    <!-- パララックスJo配置 -->
-    <div class="parallax">
-      <img class="parallax_jo" src="./images/1x/scroll_jo.png" alt="" />
+      <!-- パララックスJo配置 -->
+      <div class="parallax">
+        <img class="parallax_jo" src="./images/1x/scroll_jo.png" alt="" />
+      </div>
     </div>
+    <!-- /.hero-wrap -->
+    <!-- スペーサー：hero-wrap固定時にレイアウト崩れを防ぐ -->
+    <div id="hero-spacer" style="display: none"></div>
 
     <!-- worksセクション -->
     <section id="works">
       <div class="works_area">
         <div class="works_left">
-          <img class="works_back" src="./images/SVG/works_back.svg" alt="" />
           <h3 class="w_title">WORKS</h3>
           <p class="works_about">
             バナーデザイン、LPデザイン、WEBサイトデザイン<br />などご要望にあわせて制作致します。
@@ -156,240 +217,181 @@
         <!-- worksカード -->
         <div class="works_right">
           <ul class="card_area">
-            <li class="works_01">
-              <p class="num">01</p>
-              <p class="category">banner design</p>
-              <img
-                class="works_img"
-                src="./images/1x/works_mobileshop.png"
-                alt=""
-              />
-              <p class="works_detail">
-                スマートフォン割引プラン<br />訴求バナー
-              </p>
-              <img
-                class="to-works"
-                src="./images/1x/to_works.png"
-                alt="..works01.html"
-              />
+            <li class="works_01" data-pos="0">
+              <a href="./works/works01.html">
+                <p class="num">01</p>
+                <p class="category">banner design</p>
+                <img
+                  class="works_img"
+                  src="./images/1x/works_mobileshop.png"
+                  alt="スマートフォン割引プラン訴求バナー"
+                />
+                <p class="works_detail">
+                  スマートフォン割引プラン<br />訴求バナー
+                </p>
+                <img class="to-works" src="./images/1x/to_works.png" alt="" />
+              </a>
             </li>
-            <li class="works_02">
-              <p class="num">02</p>
-              <p class="category">banner design</p>
-              <img
-                class="works_img"
-                src="./images/1x/works02_card.png"
-                alt=""
-              />
-              <p class="works_detail">
-                アイスクリームショップ<br />SNS用訴求WEB広告
-              </p>
-              <img
-                class="to-works"
-                src="./images/1x/to_works.png"
-                alt=""
-              />
+            <li class="works_02" data-pos="1">
+              <a href="./works/works02.html">
+                <p class="num">02</p>
+                <p class="category">banner design</p>
+                <img
+                  class="works_img"
+                  src="./images/1x/works02_card.png"
+                  alt="アイスクリームショップSNS用訴求WEB広告"
+                />
+                <p class="works_detail">
+                  アイスクリームショップ<br />SNS用訴求WEB広告
+                </p>
+                <img class="to-works" src="./images/1x/to_works.png" alt="" />
+              </a>
             </li>
-            <li class="works_03">
-              <p class="num">03</p>
-              <p class="category">banner design</p>
-              <img
-                class="works_img"
-                src="./images/1x/works03_card.png"
-                alt=""
-              />
-              <p class="works_detail">
-                ハンバーガーショップ<br />SNS用訴求WEB広告
-              </p>
-              <img
-                class="to-works"
-                src="./images/1x/to_works.png"
-                alt="#works"
-              />
+            <li class="works_03" data-pos="2">
+              <a href="./works/works03.html">
+                <p class="num">03</p>
+                <p class="category">banner design</p>
+                <img
+                  class="works_img"
+                  src="./images/1x/works03_card.png"
+                  alt="ハンバーガーショップSNS用訴求WEB広告"
+                />
+                <p class="works_detail">
+                  ハンバーガーショップ<br />SNS用訴求WEB広告
+                </p>
+                <img class="to-works" src="./images/1x/to_works.png" alt="" />
+              </a>
             </li>
-            <li class="works_04">
-              <p class="num">04</p>
-              <p class="category">website design</p>
-              <img class="works_img" src="./images/1x/works_card4.png" alt="" />
-              <p class="works_detail">
-                コワーキングスペース<br />WEBサイトデザイン
-              </p>
-              <img
-                class="to-works"
-                src="./images/1x/to_works.png"
-                alt="#works"
-              />
+            <li class="works_04" data-pos="3">
+              <a href="./works/works04.html">
+                <p class="num">04</p>
+                <p class="category">website design</p>
+                <img
+                  class="works_img"
+                  src="./images/1x/works_card4.png"
+                  alt="コワーキングスペースWEBサイトデザイン"
+                />
+                <p class="works_detail">
+                  コワーキングスペース<br />WEBサイトデザイン
+                </p>
+                <img class="to-works" src="./images/1x/to_works.png" alt="" />
+              </a>
             </li>
           </ul>
+          <!-- スライダー矢印 -->
+          <div class="arrow_box">
+            <div class="slide-arrow prev-arrow"></div>
+            <div class="slide-arrow next-arrow"></div>
+          </div>
         </div>
       </div>
-      <!-- works_sp -->
-       
-     
-    
-      <!-- スライダー矢印 -->
-      <div class="arrow_box"></div>
     </section>
-
-    <!-- スクロ－ルで拡大Jo -->
-    <div class="zoom">
-      <img class="zoom_jo" src="./images/svg/contact_jo_ol.svg" alt="" />
-    </div>
-    <!-- スクロール拡大テスト -->
-    <div class="circle"></div>
-
-    <!-- contactセクション -->
-    <section id="contact">
-      <div class="contact_area">
-        <h3 class="c_title">CONTACT</h3>
-        <p class="contact_detail">
-          お仕事の依頼やお問い合わせは下記よりお願いいたします。お気軽にご相談ください。
-        </p>
-      </div>
-
-      <form
-        class="c-form"
-        action="https://docs.google.com/forms/u/0/d/e/1FAIpQLSdwdESwhHhAxGPRSBtr7klNbWAbdW4nmoYdu7Y2v95YxGDTSw/formResponse"
-        method="POST"
-      >
-        <div class="c-form_item">
-          <label class="c-form_label" for="field-name"
-            >お名前
-            <span class="c-form_required">必須</span>
-          </label>
-          <input
-            name="entry.280174712"
-            class="c-form_input"
-            id="feild-name"
-            placefolder="例：山田 花子"
-            type="text"
-            required="required"
-          />
-        </div>
-
-        <div class="c-form_item">
-          <label class="c-form_label" for="field-mail"
-            >メールアドレス
-            <span class="c-form_required">必須</span>
-          </label>
-          <input
-            name="entry.286176098"
-            class="c-form_input"
-            id="field-mail"
-            placeholder="aaaaaaa@aaaaa.co.jp"
-            type="email"
-            required="required"
-          />
-        </div>
-
-        <div class="c-form_item">
-          <label class="c-form_label" for="field-message"
-            >お問い合わせ内容</label
+    <div class="gradient">
+      <!-- スクロ－ルで拡大Jo -->
+      <div class="zoom">
+        <div class="zoom_sticky">
+          <!-- <img class="zoom_jo" src="./images/svg/contact_jo_ol.svg" alt="" /> -->
+          <svg
+            class="zoom_jo"
+            xmlns="http://www.w3.org/2000/svg"
+            id="zoom-jo-svg"
+            viewBox="0 0 326.73 241.41"
           >
-          <textarea
-            name="entry.5281731"
-            class="c-form_input"
-            id="field-message"
-            placeholder="お気軽にご記入ください。"
-          ></textarea>
-        </div>
-
-        <div class="c-form_submit">
-          <button type="submit">送信する</button>
-        </div>
-      </form>
-    </section>
-
-    <!-- footerセクション -->
-    <footer id="footer">
-      <div class="footer_area">
-        <nav class="footer_nav">
-          <ul>
-            <li><a href="about_me.html">ABOUT</a></li>
-            <li><a href="works.html">WORKS</a></li>
-            <li><a href="#contact">CONTACT</a></li>
-          </ul>
-        </nav>
-        <div class="copy_area">
-          <p class="copy">©︎Jodo Miyuu Portofolio site,Ltd.</p>
+            <g id="zoom-jo-paths">
+              <g>
+                <path
+                  fill="#fff"
+                  d="M98.45,192.86c-6.66-.41-12.46-1.58-17.67-3.77-13.69,48.32-50.46,59.4-80.78,48.43l2.14-34.34c24.08,12.45,41.86,1.53,47.24-24.86l29.48-143.28-41.79-2.6L48.17,0l70.81,4.4-21.08,102.65-6.59,33c-3.39,15.82,4.52,21.93,16.23,22.66,14.91.93,35.19-7.17,50.76-16.89l4.92,28.37c-18.66,12.2-42.4,20.08-64.76,18.69Z"
+                />
+                <path
+                  fill="#fff"
+                  d="M275.01,124.93c-5.32,42.78-37.2,76.19-74.31,73.88-32.87-2.04-48.85-27.52-46.82-60.12,2.85-45.86,35.76-82.93,74.73-80.51,20.15,1.25,34.15,11.44,41.46,26.53,11.27,19.86,35.99,11.82,55.02,1.03l1.65,29.11c-16.86,10.13-35.98,13.73-51.72,10.09ZM241.92,117.82c1.01-16.17-4.02-29.52-17.27-30.35-19.35-1.2-35.43,22.01-37.26,51.44-1.01,16.17,4.27,29.8,17.26,30.61,19.35,1.2,35.43-22.01,37.28-51.7Z"
+                />
+              </g>
+            </g>
+          </svg>
         </div>
       </div>
-    </footer>
-<!-- スクリプトタグは一番後ろ -->
+
+      <!-- スクロール拡大テスト -->
+      <!-- <div class="circle"></div> -->
+
+      <!-- contactセクション -->
+      <section id="contact">
+        <div class="contact_area">
+          <h3 class="c_title">CONTACT</h3>
+          <p class="contact_detail">
+            お仕事の依頼やお問い合わせは下記よりお願いいたします。お気軽にご相談ください。
+          </p>
+        </div>
+        <form
+          class="c-form"
+          action="https://docs.google.com/forms/u/0/d/e/1FAIpQLSdwdESwhHhAxGPRSBtr7klNbWAbdW4nmoYdu7Y2v95YxGDTSw/formResponse"
+          method="POST"
+        >
+          <div class="c-form_item">
+            <label class="c-form_label" for="field-name"
+              >お名前
+              <span class="c-form_required">必須</span>
+            </label>
+            <input
+              name="entry.280174712"
+              class="c-form_input"
+              id="feild-name"
+              placeholder="例：山田 花子"
+              type="text"
+              required="required"
+            />
+          </div>
+          <div class="c-form_item">
+            <label class="c-form_label" for="field-mail"
+              >メールアドレス
+              <span class="c-form_required">必須</span>
+            </label>
+            <input
+              name="entry.286176098"
+              class="c-form_input"
+              id="field-mail"
+              placeholder="aaaaaaa@aaaaa.co.jp"
+              type="email"
+              required="required"
+            />
+          </div>
+          <div class="c-form_item">
+            <label class="c-form_label" for="field-message"
+              >お問い合わせ内容</label
+            >
+            <textarea
+              name="entry.5281731"
+              class="c-form_input"
+              id="field-message"
+              placeholder="お気軽にご記入ください。"
+            ></textarea>
+          </div>
+          <div class="c-form_submit">
+            <button type="submit">送信する</button>
+          </div>
+        </form>
+      </section>
+      <!-- footerセクション -->
+      <footer id="footer">
+        <div class="footer_area">
+          <nav class="footer_nav">
+            <ul>
+              <li><a href="about-me.html">ABOUT</a></li>
+              <li><a href="works.html">WORKS</a></li>
+              <li><a href="#contact">CONTACT</a></li>
+            </ul>
+          </nav>
+          <div class="copy_area">
+            <p class="copy">©︎Jodo Miyuu Portofolio site,Ltd.</p>
+          </div>
+        </div>
+      </footer>
+    </div>
+    <!-- スクリプトタグは一番後ろ -->
     <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
-    <script src="https://cdn.jsdelivr.net/npm/slick-carousel@1.8.1/slick/slick.min.js"></script>
-   <script>
-    // ハンバーガー
-   $(function() {
-      $(".hamburger").click(function(){
-      $(".hamburger").toggleClass("open");
-      $(".header__nav-sp").fadeToggle();
-      });
-    
-   });
-  //  worksスライダー
-   $('.works_right').slick({
-    slidesToShow: 4,
-    slidesToScroll: 1,
-   });
-   $('.works_right').slick({
-    slidesToShow: 4, // スライドを4つ表示
-    slidesToScroll: 1, // 一枚ずつ表示切替
-    arrows: true, // デフォルトの矢印を表示
-    responsive: [{
-        breakpoint: 768,
-        settings: {
-        slidesToShow: 1
-        }
-    }]
-    });
-  $('.works_right').slick({
-    slidesToShow: 4,
-    slidesToScroll: 1,
-    arrows: true,
-    prevArrow: '<div class="slide-arrow prev-arrow"></div>',
-    nextArrow: '<div class="slide-arrow next-arrow"></div>'
-  });
-  $('.works_right').slick({
-    slidesToShow: 4,
-    slidesToScroll: 1,
-    arrows: true,
-    appendArrows: $('.arrow_box'),
-    prevArrow: '<div class="slide-arrow prev-arrow"></div>',
-    nextArrow: '<div class="slide-arrow next-arrow"></div>'
-  });
-  // スクロールで拡大
-  $(function () {
-    /* スクロール量　代入用 */
-    var scroll;
-    /* 円の大きさ+スクロール量　代入用 */
-    var sum;
-    $(window).scroll(function () {
-        /* スクロール量を取得 */
-        scroll = $(this).scrollTop();
-        /* コンソールログで確認  */
-        console.log(scroll);
-        /* 円の大きさ+スクロール量 / 50（調整）*/
-        sum = 1 + scroll / 50;
-        console.log(sum);
-        /* 円の大きさにスクロール量を足す */
-        $(".circle").css({
-            "transform": "scale(" + sum + ")"
-        })
-    })
-})
-
-
-
-
-
-   </script>
-
-   
-   
-
-
-
-
+    <!-- <script src="https://cdn.jsdelivr.net/npm/slick-carousel@1.8.1/slick/slick.min.js"></script> -->
+    <script src="./js/script.js"></script>
   </body>
 </html>
